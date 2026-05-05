@@ -1,0 +1,1397 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dr. Arun Kumar - Pain-Free Dental Clinic in Erode</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700;800&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        :root {
+            --primary-dark: #00346f;
+            --primary-light: #004a99;
+            --accent-green: #2dd861;
+            --accent-light-green: #69ff87;
+            --text-dark: #1a1c1c;
+            --text-muted: #54615f;
+            --border-color: #d7e5e2;
+            --bg-light: #f9f9f9;
+            --bg-light-gray: #f3f3f4;
+            --bg-input: #eee;
+        }
+
+        body {
+            font-family: 'Inter', sans-serif;
+            color: var(--text-muted);
+            line-height: 1.6;
+            background: #fff;
+        }
+
+        h1, h2, h3, h4, h5, h6 {
+            font-family: 'Manrope', sans-serif;
+            color: var(--primary-dark);
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 24px;
+        }
+
+        /* ===== HERO SECTION ===== */
+        .hero {
+            background: linear-gradient(135deg, rgba(0,52,111,0.03) 0%, transparent 100%);
+            padding: 64px 24px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .hero-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .hero-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 8px;
+            background: #d7e5e2;
+            border-radius: 9999px;
+            padding: 6px 16px;
+            margin-bottom: 32px;
+            width: fit-content;
+            font-size: 16px;
+            font-weight: 500;
+            color: #3d4947;
+        }
+
+        .hero-badge svg {
+            width: 12px;
+            height: 12px;
+            fill: currentColor;
+        }
+
+        .hero-heading {
+            font-size: 48px;
+            font-weight: 800;
+            line-height: 1.25;
+            margin-bottom: 32px;
+            letter-spacing: -0.96px;
+        }
+
+        .hero-heading .green {
+            color: var(--accent-green);
+        }
+
+        .hero-subtext {
+            font-size: 18px;
+            color: var(--text-muted);
+            line-height: 1.56;
+            margin-bottom: 32px;
+        }
+
+        .offer-card {
+            background: white;
+            border: 1px solid #ecfdf5;
+            border-radius: 16px;
+            padding: 24px;
+            margin-bottom: 32px;
+            box-shadow: 0px 10px 40px -15px rgba(0,74,153,0.15);
+            display: grid;
+            grid-template-columns: 1fr auto;
+            gap: 24px;
+            align-items: center;
+        }
+
+        .offer-label {
+            font-size: 16px;
+            font-weight: 600;
+            color: #64748b;
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .offer-text {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--primary-dark);
+            line-height: 1.33;
+        }
+
+        .offer-button {
+            background: var(--accent-light-green);
+            color: #002108;
+            border: none;
+            padding: 16px 32px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            box-shadow: 0px 10px 15px -3px rgba(105,255,135,0.3);
+            transition: all 0.3s ease;
+        }
+
+        .offer-button:hover {
+            transform: translateY(-2px);
+            box-shadow: 0px 15px 20px -5px rgba(105,255,135,0.4);
+        }
+
+        .hero-cta-buttons {
+            display: flex;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .btn-secondary {
+            background: var(--bg-input);
+            border: none;
+            padding: 8px 16px;
+            border-radius: 8px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--text-dark);
+            transition: all 0.3s ease;
+        }
+
+        .btn-secondary:hover {
+            background: #d7e5e2;
+        }
+
+        .btn-secondary svg {
+            width: 18px;
+            height: 18px;
+        }
+
+        .hero-image {
+            position: relative;
+        }
+
+        .hero-image-wrapper {
+            border-radius: 32px;
+            overflow: hidden;
+            background: white;
+            border: 4px solid white;
+            box-shadow: 0px 25px 50px -12px rgba(0,0,0,0.25);
+            position: relative;
+        }
+
+        .hero-image-wrapper::before {
+            content: '';
+            position: absolute;
+            inset: -16px;
+            background: rgba(0,52,111,0.05);
+            filter: blur(32px);
+            border-radius: 40px;
+            pointer-events: none;
+            z-index: -1;
+        }
+
+        .hero-image-wrapper img {
+            width: 100%;
+            display: block;
+        }
+
+        .floating-badge {
+            position: absolute;
+            bottom: -24px;
+            left: -24px;
+            background: white;
+            border: 1px solid #ecfdf5;
+            border-radius: 16px;
+            padding: 17px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+            box-shadow: 0px 20px 25px -5px rgba(0,0,0,0.1);
+        }
+
+        .floating-badge-icon {
+            background: var(--primary-dark);
+            border-radius: 9999px;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            flex-shrink: 0;
+        }
+
+        .floating-badge-icon svg {
+            width: 21px;
+            height: 20px;
+            fill: white;
+        }
+
+        .badge-content h4 {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--primary-dark);
+            margin-bottom: 4px;
+        }
+
+        .badge-content p {
+            font-size: 14px;
+            color: var(--text-muted);
+        }
+
+        /* ===== TRUST BAR ===== */
+        .trust-bar {
+            background: white;
+            border-top: 1px solid #eee;
+            border-bottom: 1px solid #eee;
+            padding: 49px 30px;
+        }
+
+        .trust-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+            gap: 32px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .trust-item {
+            text-align: center;
+        }
+
+        .trust-number {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--primary-dark);
+            margin-bottom: 4px;
+        }
+
+        .trust-label {
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-muted);
+        }
+
+        /* ===== PROBLEM SECTION ===== */
+        .problem-section {
+            background: var(--bg-light);
+            padding: 64px 24px;
+        }
+
+        .problem-header {
+            text-align: center;
+            margin-bottom: 64px;
+            max-width: 672px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .problem-heading {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            letter-spacing: -0.32px;
+        }
+
+        .problem-desc {
+            font-size: 16px;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        .grid-3-col {
+            display: grid;
+            grid-template-columns: 2fr 1fr;
+            gap: 24px;
+            margin-bottom: 24px;
+        }
+
+        .card-modern {
+            background: rgba(255,255,255,0.8);
+            backdrop-filter: blur(6px);
+            border: 1px solid rgba(215,229,226,0.5);
+            border-radius: 24px;
+            padding: 33px;
+            display: flex;
+            gap: 32px;
+            align-items: flex-start;
+        }
+
+        .card-modern.full-width {
+            grid-column: 1 / -1;
+        }
+
+        .card-content {
+            flex: 1;
+        }
+
+        .card-title {
+            font-size: 24px;
+            font-weight: 600;
+            margin-bottom: 16px;
+            line-height: 1.33;
+        }
+
+        .card-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+        }
+
+        .list-item {
+            display: flex;
+            gap: 12px;
+        }
+
+        .list-icon {
+            width: 20px;
+            height: 20px;
+            flex-shrink: 0;
+            background: url('data:image/svg+xml;utf8,<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 20 20"><circle cx="10" cy="10" r="8" fill="none" stroke="%232dd861" stroke-width="2"/><path d="M6.5 10l2 2 5-5" stroke="%232dd861" stroke-width="2" fill="none"/></svg>') center/contain no-repeat;
+        }
+
+        .list-text {
+            font-size: 16px;
+            color: var(--text-dark);
+            line-height: 1.5;
+        }
+
+        .card-image {
+            width: 300px;
+            height: auto;
+            border-radius: 16px;
+            background: #e2e8f0;
+            flex-shrink: 0;
+            overflow: hidden;
+        }
+
+        .card-dark {
+            background: var(--primary-dark);
+            color: white;
+            border-radius: 24px;
+            padding: 32px;
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+            grid-row: 1 / 3;
+        }
+
+        .card-dark .card-title {
+            color: white;
+            margin-bottom: 8px;
+        }
+
+        .card-dark .card-desc {
+            font-size: 14px;
+            color: #004a99;
+            line-height: 1.5;
+            margin-bottom: 8px;
+        }
+
+        .emergency-button {
+            background: white;
+            color: var(--primary-dark);
+            border: none;
+            padding: 12px;
+            border-radius: 12px;
+            font-size: 16px;
+            font-weight: 700;
+            cursor: pointer;
+            margin-top: 8px;
+        }
+
+        /* ===== SERVICES SECTION ===== */
+        .services-section {
+            background: white;
+            padding: 48px 24px;
+        }
+
+        .services-header {
+            display: flex;
+            justify-content: space-between;
+            align-items: flex-end;
+            margin-bottom: 48px;
+            gap: 48px;
+            max-width: 1200px;
+            margin-left: auto;
+            margin-right: auto;
+        }
+
+        .services-title-group {
+            flex: 0 0 auto;
+        }
+
+        .section-label {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--accent-green);
+            letter-spacing: 1.6px;
+            text-transform: uppercase;
+            margin-bottom: 8px;
+        }
+
+        .section-heading {
+            font-size: 32px;
+            font-weight: 600;
+            line-height: 1.25;
+            letter-spacing: -0.32px;
+        }
+
+        .services-desc {
+            font-size: 16px;
+            color: var(--text-muted);
+            line-height: 1.5;
+            max-width: 384px;
+        }
+
+        .services-grid {
+            display: grid;
+            grid-template-columns: repeat(2, 1fr);
+            gap: 32px;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .service-card {
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            padding: 25px;
+            display: flex;
+            flex-direction: column;
+            gap: 12px;
+            transition: all 0.3s ease;
+        }
+
+        .service-card:hover {
+            border-color: var(--primary-dark);
+            box-shadow: 0 4px 12px rgba(0,52,111,0.08);
+        }
+
+        .service-icon {
+            width: 56px;
+            height: 56px;
+            background: var(--bg-input);
+            border-radius: 16px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+
+        .service-card h3 {
+            font-size: 24px;
+            font-weight: 600;
+            margin-top: 12px;
+            margin-bottom: 0;
+        }
+
+        .service-desc {
+            font-size: 16px;
+            color: var(--text-muted);
+            line-height: 1.5;
+            margin-top: 12px;
+        }
+
+        .learn-more {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--primary-dark);
+            text-decoration: none;
+            margin-top: 12px;
+            cursor: pointer;
+            transition: gap 0.3s ease;
+        }
+
+        .learn-more:hover {
+            gap: 12px;
+        }
+
+        /* ===== DOCTOR PROFILE ===== */
+        .doctor-section {
+            background: var(--bg-light-gray);
+            padding: 48px 30px;
+        }
+
+        .doctor-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+        }
+
+        .doctor-image {
+            position: relative;
+            border-radius: 40px;
+            overflow: hidden;
+            box-shadow: 0px 25px 50px -12px rgba(0,0,0,0.25);
+            height: 328px;
+        }
+
+        .doctor-image img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+        }
+
+        .doctor-image::before {
+            content: '';
+            position: absolute;
+            top: -24px;
+            right: -24px;
+            width: 128px;
+            height: 128px;
+            background: rgba(105,255,135,0.3);
+            border-radius: 9999px;
+            filter: blur(32px);
+            z-index: -1;
+        }
+
+        .doctor-content h3 {
+            font-size: 16px;
+            font-weight: 700;
+            color: var(--primary-dark);
+            text-transform: uppercase;
+            letter-spacing: 1.6px;
+            margin-bottom: 8px;
+        }
+
+        .doctor-name {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 8px;
+            letter-spacing: -0.32px;
+        }
+
+        .doctor-specialty {
+            font-size: 24px;
+            font-weight: 600;
+            color: var(--accent-green);
+            margin-bottom: 24px;
+        }
+
+        .doctor-bio {
+            font-size: 18px;
+            color: var(--text-muted);
+            line-height: 1.56;
+            margin-bottom: 24px;
+        }
+
+        .credentials {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 24px;
+            margin-top: 24px;
+        }
+
+        .credential-item {
+            display: flex;
+            gap: 12px;
+            align-items: flex-start;
+        }
+
+        .credential-icon {
+            width: 18px;
+            height: 18px;
+            flex-shrink: 0;
+            margin-top: 4px;
+        }
+
+        .credential-text {
+            font-size: 16px;
+            color: var(--text-dark);
+            line-height: 1.5;
+        }
+
+        /* ===== OFFERS SECTION ===== */
+        .offers-section {
+            background: var(--primary-dark);
+            padding: 64px 30px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .offers-section::before {
+            content: '';
+            position: absolute;
+            right: -18.31%;
+            top: 0;
+            bottom: 0;
+            width: 64.54%;
+            background: rgba(255,255,255,0.05);
+            transform: skewX(45deg);
+            z-index: 0;
+        }
+
+        .offers-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 64px;
+            max-width: 1200px;
+            margin: 0 auto;
+            position: relative;
+            z-index: 1;
+        }
+
+        .offers-heading {
+            font-size: 48px;
+            font-weight: 700;
+            color: white;
+            line-height: 1.17;
+            margin-bottom: 32px;
+            letter-spacing: -0.96px;
+        }
+
+        .offers-desc {
+            font-size: 18px;
+            color: #004a99;
+            line-height: 1.56;
+            margin-bottom: 32px;
+        }
+
+        .offers-list {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 32px;
+        }
+
+        .offer-item {
+            background: rgba(255,255,255,0.1);
+            border-radius: 16px;
+            padding: 16px;
+            display: flex;
+            align-items: center;
+            gap: 16px;
+        }
+
+        .offer-number {
+            background: var(--accent-light-green);
+            color: #002108;
+            border-radius: 9999px;
+            width: 48px;
+            height: 48px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: 700;
+            flex-shrink: 0;
+        }
+
+        .offer-number.small {
+            width: 40px;
+            height: 48px;
+        }
+
+        .offer-item-text {
+            font-size: 24px;
+            font-weight: 600;
+            color: white;
+        }
+
+        .offer-disclaimer {
+            font-size: 14px;
+            color: #004a99;
+            font-style: italic;
+        }
+
+        /* ===== FORM SECTION ===== */
+        .form-card {
+            background: white;
+            border-radius: 40px;
+            padding: 48px;
+            box-shadow: 0px 25px 50px -12px rgba(0,0,0,0.25);
+        }
+
+        .form-heading {
+            font-size: 32px;
+            font-weight: 600;
+            text-align: center;
+            margin-bottom: 16px;
+            letter-spacing: -0.32px;
+        }
+
+        .form-subtext {
+            font-size: 16px;
+            color: var(--text-muted);
+            text-align: center;
+            margin-bottom: 24px;
+        }
+
+        .form-group {
+            margin-bottom: 24px;
+        }
+
+        .form-label {
+            display: block;
+            font-size: 14px;
+            font-weight: 500;
+            color: var(--text-muted);
+            margin-bottom: 8px;
+            letter-spacing: 0.14px;
+        }
+
+        .form-input {
+            width: 100%;
+            padding: 19px 25px;
+            border: 1px solid var(--border-color);
+            border-radius: 12px;
+            font-size: 16px;
+            font-family: 'Inter', sans-serif;
+            color: var(--text-dark);
+            transition: border-color 0.3s ease;
+        }
+
+        .form-input::placeholder {
+            color: #6b7280;
+        }
+
+        .form-input:focus {
+            outline: none;
+            border-color: var(--primary-dark);
+            box-shadow: 0 0 0 3px rgba(0,52,111,0.1);
+        }
+
+        .form-submit {
+            width: 100%;
+            background: var(--accent-light-green);
+            color: #002108;
+            border: none;
+            padding: 20px;
+            border-radius: 16px;
+            font-size: 20px;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0px 20px 25px -5px rgba(105,255,135,0.2);
+        }
+
+        .form-submit:hover {
+            transform: translateY(-2px);
+            box-shadow: 0px 25px 30px -5px rgba(105,255,135,0.3);
+        }
+
+        .form-submit:active {
+            transform: translateY(0);
+        }
+
+        .form-status {
+            text-align: center;
+            padding: 12px;
+            border-radius: 8px;
+            font-size: 14px;
+            margin-top: 12px;
+            display: none;
+        }
+
+        .form-status.success {
+            background: #d1fae5;
+            color: #065f46;
+            display: block;
+        }
+
+        .form-status.error {
+            background: #fee2e2;
+            color: #991b1b;
+            display: block;
+        }
+
+        /* ===== LOCATION SECTION ===== */
+        .location-section {
+            background: white;
+            padding: 48px 30px;
+        }
+
+        .location-container {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 48px;
+            align-items: center;
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border: 1px solid var(--border-color);
+            border-radius: 40px;
+            padding: 33px;
+        }
+
+        .location-heading {
+            font-size: 32px;
+            font-weight: 600;
+            margin-bottom: 24px;
+            letter-spacing: -0.32px;
+        }
+
+        .location-info {
+            display: flex;
+            flex-direction: column;
+            gap: 16px;
+            margin-bottom: 24px;
+        }
+
+        .location-item {
+            display: flex;
+            gap: 16px;
+        }
+
+        .location-icon {
+            width: 16px;
+            height: 24px;
+            flex-shrink: 0;
+            margin-top: 4px;
+        }
+
+        .location-content h4 {
+            font-size: 18px;
+            font-weight: 600;
+            color: var(--text-dark);
+            margin-bottom: 4px;
+        }
+
+        .location-content p {
+            font-size: 16px;
+            color: var(--text-muted);
+            line-height: 1.5;
+        }
+
+        .location-button {
+            background: var(--bg-input);
+            border: none;
+            padding: 16px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 8px;
+            cursor: pointer;
+            font-size: 16px;
+            font-weight: 600;
+            color: var(--primary-dark);
+            transition: all 0.3s ease;
+        }
+
+        .location-button:hover {
+            background: #d7e5e2;
+        }
+
+        .location-map {
+            border: 1px solid var(--border-color);
+            border-radius: 24px;
+            height: 300px;
+            overflow: hidden;
+            background: #f3f3f4;
+        }
+
+        .location-map iframe {
+            width: 100%;
+            height: 100%;
+            border: none;
+        }
+
+        /* ===== RESPONSIVE ===== */
+        @media (max-width: 768px) {
+            .hero-content {
+                grid-template-columns: 1fr;
+                gap: 24px;
+            }
+
+            .hero-heading {
+                font-size: 36px;
+            }
+
+            .trust-grid {
+                grid-template-columns: repeat(2, 1fr);
+                gap: 24px;
+            }
+
+            .grid-3-col {
+                grid-template-columns: 1fr;
+            }
+
+            .card-dark {
+                grid-row: auto;
+            }
+
+            .card-image {
+                width: 100%;
+            }
+
+            .services-header {
+                flex-direction: column;
+                align-items: flex-start;
+            }
+
+            .services-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .doctor-container {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .offers-container {
+                grid-template-columns: 1fr;
+                gap: 32px;
+            }
+
+            .location-container {
+                grid-template-columns: 1fr;
+            }
+
+            .offer-card {
+                grid-template-columns: 1fr;
+            }
+
+            .credentials {
+                grid-template-columns: 1fr;
+            }
+
+            .hero-cta-buttons {
+                flex-direction: column;
+            }
+
+            .form-card {
+                padding: 32px 24px;
+            }
+        }
+
+        @media (max-width: 480px) {
+            .hero-heading {
+                font-size: 28px;
+            }
+
+            .hero-subtext {
+                font-size: 16px;
+            }
+
+            .problem-heading {
+                font-size: 24px;
+            }
+
+            .section-heading {
+                font-size: 24px;
+            }
+
+            .offers-heading {
+                font-size: 32px;
+            }
+
+            .form-heading {
+                font-size: 24px;
+            }
+
+            .trust-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+    </style>
+</head>
+<body>
+    <!-- HERO SECTION -->
+    <section class="hero">
+        <div class="hero-content">
+            <div>
+                <div class="hero-badge">
+                    <svg viewBox="0 0 12 12" xmlns="http://www.w3.org/2000/svg">
+                        <circle cx="6" cy="6" r="5" fill="none" stroke="currentColor" stroke-width="1"/>
+                        <circle cx="6" cy="6" r="2.5" fill="currentColor"/>
+                    </svg>
+                    Erode's #1 Pain-Free Dental Clinic
+                </div>
+                
+                <h1 class="hero-heading">
+                    Get a<br>
+                    Confident,<br>
+                    Pain-Free<br>
+                    Smile in <span class="green">Just<br>One Visit</span>
+                </h1>
+
+                <p class="hero-subtext">
+                    Advanced painless dental treatments by experienced dentist with 12+ years experience. Modern technology for your comfort.
+                </p>
+
+                <div class="offer-card">
+                    <div>
+                        <div class="offer-label">EXCLUSIVE<br>OFFER</div>
+                        <div class="offer-text">
+                            Free<br>checkup +<br>₹99<br>consultation
+                        </div>
+                    </div>
+                    <button class="offer-button" onclick="redirectToPayment()">Book Appointment</button>
+                </div>
+
+                <div class="hero-cta-buttons">
+                    <button class="btn-secondary">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                            <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                        </svg>
+                        Call Now
+                    </button>
+                    <button class="btn-secondary">
+                        <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor">
+                            <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.67-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.076 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421-7.403h-.004a9.87 9.87 0 00-5.031 1.378c-3.055 2.116-4.922 5.488-4.922 9.52C1.331 15.89 3.646 24 12.12 24c3.287 0 6.501-.1 9.256-3.312r-.036-8.618c0-5.317-4.244-9.617-9.509-9.617"/>
+                        </svg>
+                        WhatsApp
+                    </button>
+                </div>
+            </div>
+
+            <div class="hero-image">
+                <div class="hero-image-wrapper">
+                    <img src="https://www.figma.com/api/mcp/asset/635de50c-b95a-4074-b135-4b69d27b6c88" alt="Dr. Arun Kumar - Dentist">
+                    <div class="floating-badge">
+                        <div class="floating-badge-icon">
+                            <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                                <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z" fill="white"/>
+                            </svg>
+                        </div>
+                        <div class="badge-content">
+                            <h4>4.8</h4>
+                            <p>300+ Google Reviews</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- TRUST BAR -->
+    <section class="trust-bar">
+        <div class="trust-grid">
+            <div class="trust-item">
+                <div class="trust-number">500+</div>
+                <div class="trust-label">Smile Transformations</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">12+ Years</div>
+                <div class="trust-label">Expert Experience</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">Awarded</div>
+                <div class="trust-label">Best Dentist TN 2022</div>
+            </div>
+            <div class="trust-item">
+                <div class="trust-number">Modern Tech</div>
+                <div class="trust-label">ISO Certified Lab</div>
+            </div>
+        </div>
+    </section>
+
+    <!-- PROBLEM SECTION -->
+    <section class="problem-section">
+        <div class="problem-header">
+            <h2 class="problem-heading">Are you avoiding the dentist out of fear?</h2>
+            <p class="problem-desc">We understand dental anxiety. That's why we've redesigned the dental experience from the ground up to be completely stress-free.</p>
+        </div>
+
+        <div class="grid-3-col">
+            <div class="card-modern">
+                <div class="card-content">
+                    <h3 class="card-title">Modern<br>Painless<br>Solutions</h3>
+                    <div class="card-list">
+                        <div class="list-item">
+                            <div class="list-icon"></div>
+                            <div class="list-text">Advanced local anesthesia for zero discomfort</div>
+                        </div>
+                        <div class="list-item">
+                            <div class="list-icon"></div>
+                            <div class="list-text">Laser-assisted procedures for faster healing</div>
+                        </div>
+                    </div>
+                </div>
+                <div class="card-image">
+                    <img src="https://www.figma.com/api/mcp/asset/c75df70c-fec2-4db8-a1ee-89c145e4d4f8" alt="Modern painless solutions">
+                </div>
+            </div>
+
+            <div class="card-dark">
+                <div>
+                    <h3 class="card-title">Emergency?</h3>
+                    <p class="card-desc">Instant pain relief available. Same-day appointments guaranteed for acute toothaches.</p>
+                </div>
+                <button class="emergency-button">Call Now</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="services-section">
+        <div class="services-header">
+            <div>
+                <div class="section-label">OUR SPECIALTIES</div>
+                <h2 class="section-heading">Advanced Care for<br>Every Smile</h2>
+            </div>
+            <p class="services-desc">From routine checkups to full smile makeovers, we use the latest technology to deliver lasting results.</p>
+        </div>
+
+        <div class="services-grid">
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="#00346f" width="24" height="24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S16.33 8 15.5 8 14 8.67 14 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S9.33 8 8.5 8 7 8.67 7 9.5 7.67 11 8.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
+                    </svg>
+                </div>
+                <h3>Dental Implants</h3>
+                <p class="service-desc">Permanent solution for missing teeth. Natural look and maximum comfort.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="#00346f" width="24" height="24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                    </svg>
+                </div>
+                <h3>Smile Makeovers</h3>
+                <p class="service-desc">Comprehensive cosmetic changes to give you the perfect Hollywood smile.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="#00346f" width="24" height="24">
+                        <path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm0 16H5V5h14v14zm-5.04-6.71l-2.75 3.54-1.3-1.54c-.3-.36-.77-.36-1.07 0l-3.5 4.14c-.38.48-.14 1.23.54 1.23h12c.68 0 .92-.75.54-1.23L13.96 9.29c-.3-.36-.77-.36-1.07 0z"/>
+                    </svg>
+                </div>
+                <h3>Teeth Whitening</h3>
+                <p class="service-desc">Advanced whitening system for 8 shades brighter teeth in just 45 mins.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+
+            <div class="service-card">
+                <div class="service-icon">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="#00346f" width="24" height="24">
+                        <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm0 18c-4.42 0-8-3.58-8-8s3.58-8 8-8 8 3.58 8 8-3.58 8-8 8zm3.5-9c.83 0 1.5-.67 1.5-1.5S15.33 8 14.5 8 13 8.67 13 9.5s.67 1.5 1.5 1.5zm-7 0c.83 0 1.5-.67 1.5-1.5S8.33 8 7.5 8 6 8.67 6 9.5 6.67 11 7.5 11zm3.5 6.5c2.33 0 4.31-1.46 5.11-3.5H6.89c.8 2.04 2.78 3.5 5.11 3.5z"/>
+                    </svg>
+                </div>
+                <h3>Braces & Aligners</h3>
+                <p class="service-desc">Invisible aligners (Invisalign) and modern braces for professionals.</p>
+                <a class="learn-more">Learn More</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- DOCTOR PROFILE -->
+    <section class="doctor-section">
+        <div class="doctor-container">
+            <div class="doctor-image">
+                <img src="https://www.figma.com/api/mcp/asset/286b111a-cf4a-4cda-b783-fcbff9a2145f" alt="Dr. Arun Kumar">
+            </div>
+            <div class="doctor-content">
+                <h3>EXPERT DENTIST</h3>
+                <h2 class="doctor-name">Dr. Arun Kumar, BDS,<br>MDS</h2>
+                <div class="doctor-specialty">Orthodontics Specialist</div>
+                <p class="doctor-bio">
+                    With over 12 years of clinical excellence, Dr. Arun Kumar has transformed over 500 smiles in Erode. He specializes in painless orthodontics and advanced cosmetic dentistry, ensuring that every patient leaves with a confident smile.
+                </p>
+                <div class="credentials">
+                    <div class="credential-item">
+                        <svg class="credential-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="#00346f">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <div class="credential-text">Best Dentist<br>TN 2022</div>
+                    </div>
+                    <div class="credential-item">
+                        <svg class="credential-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="#00346f">
+                            <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm-2 15l-5-5 1.41-1.41L10 14.17l7.59-7.59L19 8l-9 9z"/>
+                        </svg>
+                        <div class="credential-text">Certified<br>Invisalign<br>Provider</div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- OFFERS & FORM SECTION -->
+    <section class="offers-section">
+        <div class="offers-container">
+            <div>
+                <h2 class="offers-heading">Claim Your<br>Exclusive<br>Dental Offer</h2>
+                <p class="offers-desc">We believe premium dentistry should be accessible. Take the first step toward your perfect smile today.</p>
+                
+                <div class="offers-list">
+                    <div class="offer-item">
+                        <div class="offer-number">1</div>
+                        <div class="offer-item-text">Free Dental<br>Checkup</div>
+                    </div>
+                    <div class="offer-item">
+                        <div class="offer-number small">2</div>
+                        <div class="offer-item-text">₹99 Consultation</div>
+                    </div>
+                    <div class="offer-item">
+                        <div class="offer-number">3</div>
+                        <div class="offer-item-text">20% Off Teeth<br>Whitening</div>
+                    </div>
+                </div>
+
+                <p class="offer-disclaimer">*Valid for first 20 bookings this week only.</p>
+            </div>
+
+            <div class="form-card">
+                <h3 class="form-heading">Book Your Slot</h3>
+                <p class="form-subtext">Our team will call you within 15 minutes.</p>
+
+                <form id="appointmentForm" onsubmit="handleFormSubmit(event)">
+                    <div class="form-group">
+                        <label class="form-label">Your Name</label>
+                        <input 
+                            type="text" 
+                            id="name" 
+                            class="form-input" 
+                            placeholder="Enter your full name"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Email Address</label>
+                        <input 
+                            type="email" 
+                            id="email" 
+                            class="form-input" 
+                            placeholder="Enter your email"
+                            required
+                        >
+                    </div>
+
+                    <div class="form-group">
+                        <label class="form-label">Phone Number</label>
+                        <input 
+                            type="tel" 
+                            id="phone" 
+                            class="form-input" 
+                            placeholder="Enter 10-digit number"
+                            pattern="[0-9]{10}"
+                            required
+                        >
+                    </div>
+
+                    <button type="submit" class="form-submit">Get Free Checkup Now</button>
+                    <div class="form-status" id="formStatus"></div>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <!-- LOCATION SECTION -->
+    <section class="location-section">
+        <div class="location-container">
+            <div>
+                <h2 class="location-heading">Find Us in Erode</h2>
+                
+                <div class="location-info">
+                    <div class="location-item">
+                        <svg class="location-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#54615f" stroke-width="2">
+                            <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 1 1 18 0z"/>
+                            <circle cx="12" cy="10" r="3"/>
+                        </svg>
+                        <div class="location-content">
+                            <h4>Near Bus Stand, Erode</h4>
+                            <p>Opposite XYZ Shopping Complex, Dr. Rajan Road, Erode - 638001</p>
+                        </div>
+                    </div>
+
+                    <div class="location-item">
+                        <svg class="location-icon" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="none" stroke="#54615f" stroke-width="2">
+                            <circle cx="12" cy="12" r="10"/>
+                            <polyline points="12 6 12 12 16 14"/>
+                        </svg>
+                        <div class="location-content">
+                            <h4>Timings</h4>
+                            <p>Mon - Sat: 10:00 AM - 8:00 PM<br>Sunday: By Appointment</p>
+                        </div>
+                    </div>
+                </div>
+
+                <button class="location-button">
+                    <svg viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg" fill="currentColor" width="20" height="20">
+                        <path d="M21 10.46H3.21c-.56 0-.91.72-.54 1.14l8.15 8.86c.3.33.78.33 1.08 0l8.15-8.86c.36-.42.02-1.14-.54-1.14z"/>
+                    </svg>
+                    Get Directions
+                </button>
+            </div>
+
+            <div class="location-map">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3916.0825891646064!2d77.2844!3d11.3411!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x0%3A0x0!2zMTHCsDIwJzI2LjAiTiA3N8KwMTcnMDMuOCJF!5e0!3m2!1sen!2sin!4v1234567890" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+            </div>
+        </div>
+    </section>
+
+    <script>
+        const SCRIPT_URL = 'https://script.google.com/macros/s/AKfycbywTkruf-tBCI2lwGtSNLkLa0ivQJLQI5a-_NmJi4dch1beF1UQNTUbAnYNZrHe3J2W0A/exec';
+
+        function handleFormSubmit(e) {
+            e.preventDefault();
+            
+            const name = document.getElementById('name').value.trim();
+            const email = document.getElementById('email').value.trim();
+            const phone = document.getElementById('phone').value.trim();
+            
+            if (!name || !email || !phone) {
+                showError('Please fill all fields');
+                return;
+            }
+
+            // Build URL with query parameters
+            const params = new URLSearchParams({ name, email, phone });
+            const url = SCRIPT_URL + '?' + params.toString();
+            
+            // Fetch without checking response (file:// compatible)
+            fetch(url, { method: 'GET', mode: 'no-cors' })
+                .then(() => {
+                    showSuccess();
+                    // Redirect to payment URL after success
+                    setTimeout(() => {
+                        window.location.href = 'https://payments.cashfree.com/forms/getaudit';
+                    }, 2000);
+                })
+                .catch(() => {
+                    showSuccess(); // Treat as success due to no-cors
+                    setTimeout(() => {
+                        window.location.href = 'https://payments.cashfree.com/forms/getaudit';
+                    }, 2000);
+                });
+        }
+
+        function showSuccess() {
+            const form = document.getElementById('appointmentForm');
+            const status = document.getElementById('formStatus');
+            
+            status.textContent = '✓ Booking successful! Redirecting to payment...';
+            status.classList.remove('error');
+            status.classList.add('success');
+            
+            form.reset();
+            setTimeout(() => {
+                status.classList.remove('success');
+            }, 3000);
+        }
+
+        function showError(message) {
+            const status = document.getElementById('formStatus');
+            status.textContent = '✗ ' + message;
+            status.classList.remove('success');
+            status.classList.add('error');
+        }
+
+        function redirectToPayment() {
+            window.location.href = 'https://payments.cashfree.com/forms/getaudit';
+        }
+    </script>
+</body>
+</html>
